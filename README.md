@@ -18,4 +18,4 @@ CCS 270 (Data Structures and Algorithms) project comparing a Binary Search Tree 
 
 ## Course Information
 - Course: CCS 270 - Data Structures and Algorithm (Fall 2026)
-- Team Members: Awrad Alshammeri 2231147283, 
+- Team Members: Awrad Alshammeri 2231147283, Deemah Alawam 2231152106
